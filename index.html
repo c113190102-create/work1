@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+
+    <style>
+  
+  #imgHead {
+    width: 100%;
+    max-height: 60vh;
+    object-fit: cover;
+  }
+
+  
+  #imgDog {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    display: block;
+    margin: -140px auto 30px;
+    border: 6px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    object-fit: cover;
+    background: #fff;
+  }
+
+  
+  .photo-card {
+    overflow: hidden;
+    border-radius: 12px;
+    transition: transform .4s ease, box-shadow .4s ease;
+  }
+
+  .photo-card img {
+    width: 100%;
+    height: auto;       
+    transition: transform .6s ease;
+  }
+
+  
+  .photo-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.18);
+  }
+
+  .photo-card:hover img {
+    transform: scale(1.08);
+  }
+</style>
+
+    
+
+</head>
+<body>
+ <body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color: #e3f2fd;">
+    <a class="navbar-brand" href="#">Animal Gallery</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Jumbotron / Header -->
+  <div class="jumbotron text-center mb-0">
+    <h1 class="display-4">動物的攝影展示</h1>
+    <p class="lead">A simple gallery of animals captured through the lens</p>
+  </div>
+
+  <!-- Gallery -->
+<div class="container my-5" id="gallery">
+  <div class="card-columns">
+
+    <!-- Card 1 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/572861/pexels-photo-572861.jpeg" class="card-img-top" alt="Curious Cat">
+      <div class="card-body">
+        <h5 class="card-title">懶虎</h5>
+        <p class="card-text">一隻老虎正慢慢地伸懶腰。
+牠厚實的身體伏在地面，前腳向前延展，鋒利卻收斂的爪子微微張開，背脊像波浪一樣拱起。隨著伸展，橘黑相間的條紋在肌肉下拉得筆直而有力量感。牠半瞇著眼，嘴巴微微張開，像是在打個無聲的哈欠，尾巴在身後輕輕擺動。
+
+那一瞬間，老虎既慵懶又威嚴，彷彿只是剛睡醒，卻仍藏著隨時能爆發的野性力量。</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/3608263/pexels-photo-3608263.jpeg" class="card-img-top" alt="Happy Dog">
+      <div class="card-body">
+        <h5 class="card-title">吃播熊</h5>
+        <p class="card-text">貓熊坐在一堆竹子前，一邊拿一邊吃，竹子多到好像永遠吃不完。</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/349758/hummingbird-bird-birds-349758.jpeg" class="card-img-top" alt="Colorful Bird">
+      <div class="card-body">
+        <h5 class="card-title">輕蜂鳥</h5>
+        <p class="card-text">一隻蜂鳥停留在半空中，快速拍動透明的翅膀。牠的身體閃著藍綠色的光澤，小巧卻充滿生命力，在柔和的背景襯托下顯得格外輕盈。</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/1054666/pexels-photo-1054666.jpeg" class="card-img-top" alt="Playful Kitten">
+      <div class="card-body">
+        <h5 class="card-title">紅土象</h5>
+        <p class="card-text">大象站在紅色土地前，厚重的身體和鮮豔的背景形成強烈對比，看起來穩重又安靜。</p>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/3342627/pexels-photo-3342627.jpeg" class="card-img-top" alt="Playful Kitten">
+      <div class="card-body">
+        <h5 class="card-title">放空猴</h5>
+        <p class="card-text">獼猴靜靜坐著發呆，眼神沒有焦點，看起來什麼都沒想。</p>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/53114/horse-arabs-stallion-ride-53114.jpeg" class="card-img-top" alt="Cute Puppy">
+      <div class="card-body">
+        <h5 class="card-title">瀏海馬</h5>
+        <p class="card-text">馬兒的瀏海長到遮住眼睛，站著不動，表情有點呆呆的，還有點陶喆的神韻。</p>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="card photo-card">
+      <img src="https://images.pexels.com/photos/1382156/pexels-photo-1382156.jpeg" class="card-img-top" alt="Colorful Parrot">
+      <div class="card-body">
+        <h5 class="card-title">仰天鹿</h5>
+        <p class="card-text">長頸鹿抬頭看向天空，長長的脖子伸直，像是在看很遠的地方。</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="bg-light text-center p-3" id="contact">
+    <p class="mb-0">
+      © 2025 Animal Gallery ｜ 
+      供應鏈管理 - 葉于珍 - C113190102
+    </p>
+  </footer>
+
+</body>
